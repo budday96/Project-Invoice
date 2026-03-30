@@ -1,0 +1,21 @@
+<?php
+
+namespace App\Models;
+
+use CodeIgniter\Model;
+
+class CustomerModel extends Model
+{
+    protected $table = 'customer';
+    protected $primaryKey = 'id_customer';
+
+    protected $allowedFields = [
+        'company_id',
+        'nama_customer',
+        'alamat',
+        'telepon',
+        'email',
+        'prefix_invoice',
+        'last_number'
+    ];
+}
